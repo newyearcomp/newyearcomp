@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="New Year Company: criamos a solução em tecnologia para o seu problema" width="100%">
+<img src="assets/banner-nyc.svg" alt="New Year Company: criamos a solução em tecnologia para o seu problema" width="100%">
 
 <br>
 
